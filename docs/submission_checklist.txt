@@ -1,0 +1,17 @@
+Submission Checklist
+
+1. Replace Back4App keys in lib/back4app_config.dart.
+2. Create Back4App class named Task.
+3. Add fields: title, description, isCompleted, user.
+4. Run flutter pub get.
+5. Run flutter run.
+6. Test registration.
+7. Test login.
+8. Test create task.
+9. Test update task.
+10. Test delete task.
+11. Test logout.
+12. Capture screenshots and place them in screenshots folder.
+13. Upload source code to GitHub.
+14. Record 2-minute YouTube video.
+15. Submit GitHub link, YouTube link, and PPT on Taxila.

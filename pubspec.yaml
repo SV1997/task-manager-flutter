@@ -1,0 +1,15 @@
+name: task_manager_back4app
+version: 1.0.0+1
+description: A Flutter CRUD Task Manager App using Back4App as Backend-as-a-Service.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  parse_server_sdk_flutter: ^9.0.0
+
+flutter:
+  uses-material-design: true

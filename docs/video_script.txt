@@ -1,0 +1,17 @@
+2-Minute YouTube Video Script
+
+Hello everyone, this is my Task Manager App developed using Flutter and Back4App.
+
+First, I will show the registration feature. The user can register using a student email ID and password.
+
+Now I will login using the registered credentials. After successful login, the user is redirected to the task dashboard.
+
+Here, I can create a new task by entering the task title and description. After saving, the task appears in the task list.
+
+Now I will update the task. I can edit the title, description, and mark the task as completed.
+
+Next, I will delete the task. Once deleted, the task is removed from the list and also from the Back4App cloud database.
+
+Finally, I will logout from the application. The session is cleared and the user is redirected to the login screen.
+
+This project helped me understand Flutter integration with Back4App, user authentication, cloud database usage, and CRUD operations without building a custom backend.
